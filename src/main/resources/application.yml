@@ -1,0 +1,9 @@
+server:
+  port: 4000
+
+spring:
+  application:
+    name: agent-hub-api
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/agent_hub
